@@ -1,0 +1,8 @@
+name = "duty-studio"
+main = "worker.mjs"
+compatibility_date = "2025-09-01"
+workers_dev = true
+[[d1_databases]]
+binding = "DB"
+database_name = "duty-studio-db"
+database_id = "8580089f-f748-4a45-95a5-5c73b4e5d508"
